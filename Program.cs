@@ -21,6 +21,12 @@ class Program
             Console.WriteLine("Введите операцию");
             string operation = Console.ReadLine()?.Trim();
 
+            if (!calculator.IsOperationAvailable(operation))
+            {
+                Console.WriteLine($"Ошибка: Операция недосптна!\n");
+                continue;
+            }
+
             Console.WriteLine("Введите второе число:");
             if (!double.TryParse(Console.ReadLine(), out double num2))
             {

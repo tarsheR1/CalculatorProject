@@ -21,10 +21,19 @@
 
         public double Calculate(string operation, double a, double b)
         {
-            if (operations.ContainsKey(operation))
                 return operations[operation](a, b);
+        }
+        
+        public bool IsOperationAvailable(string operation)
+        {
+            if (operations.ContainsKey(operation))
+            {
+                return true;
+            }
             else
-                throw new InvalidOperationException($"Операция '{operation}' не поддерживается");
+            {
+                return false;
+            }
         }
 
         public void DisplayAvailableOperations()
