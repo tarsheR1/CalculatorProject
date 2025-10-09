@@ -5,7 +5,7 @@ internal class CalculatorInput
 
     public static double NumberInput()
     {
-        Console.WriteLine("Введите число:");
+        Console.WriteLine("\nВведите число:");
         double num;
 
         while (!double.TryParse(Console.ReadLine(), out num))
@@ -18,6 +18,7 @@ internal class CalculatorInput
 
     public static string OperationInput(Calculator calculator)
     {
+        Console.WriteLine("\nВведите операцию");
         string operation = Console.ReadLine()?.Trim();
 
         while (!calculator.IsOperationAvailable(operation))

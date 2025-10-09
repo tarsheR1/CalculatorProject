@@ -14,7 +14,6 @@ class Program
             // Input
             double num1 = CalculatorInput.NumberInput();
 
-            Console.WriteLine("Введите операцию");
             string operation = CalculatorInput.OperationInput(calculator);
 
             double num2 = CalculatorInput.NumberInput();
@@ -23,7 +22,7 @@ class Program
             try
             {
                 double result = calculator.Calculate(operation, num1, num2);
-                Console.WriteLine($"Результат: {result}\n");
+                Console.WriteLine($"\nРезультат: {result}\n");
             }
             catch (Exception ex)
             {
