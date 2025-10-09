@@ -1,6 +1,7 @@
 ﻿using CalculatorProject;
+using System.Reflection.Emit;
 
-class Program
+class Program 
 {
     static void Main()
     {
@@ -9,30 +10,14 @@ class Program
         while (true)
         {
             calculator.DisplayAvailableOperations();
-         
+
             // Input
-            Console.WriteLine("Введите первое число:");
-            if(!double.TryParse(Console.ReadLine(), out double num1))
-            {
-                Console.WriteLine("Некорректный ввод числа!");
-                continue;
-            }
+            double num1 = CalculatorInput.NumberInput();
 
             Console.WriteLine("Введите операцию");
-            string operation = Console.ReadLine()?.Trim();
+            string operation = CalculatorInput.OperationInput(calculator);
 
-            if (!calculator.IsOperationAvailable(operation))
-            {
-                Console.WriteLine($"Ошибка: Операция недосптна!\n");
-                continue;
-            }
-
-            Console.WriteLine("Введите второе число:");
-            if (!double.TryParse(Console.ReadLine(), out double num2))
-            {
-                Console.WriteLine("Некорректный ввод числа!");
-                continue;
-            }
+            double num2 = CalculatorInput.NumberInput();
 
             // Calculation and output
             try
@@ -49,7 +34,7 @@ class Program
             Console.WriteLine("Для выхода введите - 'q', для продолжения любою клавишу");
 
             string input = Console.ReadLine();
-            if (input?.Trim().ToLower() == "q")  
+            if (input?.Trim().ToLower() == "q")
             {
                 break;
             }

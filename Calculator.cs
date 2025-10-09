@@ -26,14 +26,7 @@
         
         public bool IsOperationAvailable(string operation)
         {
-            if (operations.ContainsKey(operation))
-            {
-                return true;
-            }
-            else
-            {
-                return false;
-            }
+            return operations.ContainsKey(operation);
         }
 
         public void DisplayAvailableOperations()
