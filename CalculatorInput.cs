@@ -22,7 +22,7 @@ internal class CalculatorInput
 
         while (!calculator.IsOperationAvailable(operation))
         {
-            Console.WriteLine($"Ошибка: Операция недосптна! Введите опреацию из списка доступных\n");
+            Console.WriteLine($"Ошибка: Операция недосптна! Введите опреацию из списка доступных");
             operation = Console.ReadLine()?.Trim();
             continue;
         }
