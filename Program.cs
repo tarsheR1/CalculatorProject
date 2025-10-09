@@ -22,7 +22,7 @@ class Program
             try
             {
                 double result = calculator.Calculate(operation, num1, num2);
-                Console.WriteLine($"\nРезультат: {result}\n");
+                Console.WriteLine($"\nРезультат: {result}\n\n\n");
             }
             catch (Exception ex)
             {
@@ -37,6 +37,7 @@ class Program
             {
                 break;
             }
+            Console.WriteLine("\n\n\n");
         }
     }
 }

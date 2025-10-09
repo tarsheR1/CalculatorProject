@@ -31,7 +31,7 @@
 
         public void DisplayAvailableOperations()
         {
-            Console.WriteLine("\n\nДоступные операции: " + string.Join(", ", operations.Keys));
+            Console.WriteLine("Доступные операции: " + string.Join(", ", operations.Keys));
         }
 
         // Custom operations
